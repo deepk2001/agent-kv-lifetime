@@ -1,0 +1,4 @@
+# E0 validation: one request, prompt 2048, output 128.
+# Single request; TTFT/TPOT must match the unmodified simulator.
+session,turn,kind,arrival_s,prompt_len,output_len,shared_len,tool,tool_s,tool_pred_s
+0,0,chat,0.0000,2048,128,0,none,0.0000,0.0000

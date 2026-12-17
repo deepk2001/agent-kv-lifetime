@@ -1,0 +1,36 @@
+# ── Reports, slides and documents (not part of the implementation) ──
+report/
+cse587_project_report/
+presentation/
+PROJECT_CONTEXT.md
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.key
+*.tex
+*.bib
+*.bst
+*.sty
+*.js
+node_modules/
+
+# ── Simulator output: large and regenerable (plots/ is kept) ──
+agentkv/results/
+tokens.csv
+
+# ── Prediction cache (obtained separately, see README) ──
+cache/
+*.tar.gz
+*.pkl
+
+# ── Python / editor / OS ──
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+~$*

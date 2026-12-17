@@ -1,0 +1,8 @@
+gap,policy,jct_mean_s
+0.02,swap,629.0583
+0.1,swap_prefetch,762.5273
+0.5,swap_prefetch,535.762
+2.0,predictive,604.4128
+10.0,predictive,818.5786
+60.0,predictive,1238.8344
+300.0,predictive,5080.6742
